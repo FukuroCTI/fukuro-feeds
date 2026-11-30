@@ -34,30 +34,6 @@
         "timestamp": "1790640000",
         "first_seen": "2026-09-29T00:00:00+00:00",
         "last_seen": "2026-09-29T00:00:00+00:00"
-      },
-      {
-        "uuid": "8197414c-753b-5994-814b-b675114f2dbc",
-        "type": "url",
-        "category": "Network activity",
-        "value": "https://tng5.mobilegrub20.my.id/",
-        "comment": "Phishing lure impersonating Touch 'n Go, from a QR code",
-        "to_ids": true,
-        "disable_correlation": false,
-        "timestamp": "1790640000",
-        "first_seen": "2026-09-29T00:00:00+00:00",
-        "last_seen": "2026-09-29T00:00:00+00:00"
-      },
-      {
-        "uuid": "0afd032d-c357-54ec-8fa8-c25bb2cb12dc",
-        "type": "url",
-        "category": "Network activity",
-        "value": "https://tng5.mobilegrub20.my.id/login.php",
-        "comment": "Phishing lure impersonating Touch 'n Go, from a QR code",
-        "to_ids": true,
-        "disable_correlation": false,
-        "timestamp": "1790640000",
-        "first_seen": "2026-09-29T00:00:00+00:00",
-        "last_seen": "2026-09-29T00:00:00+00:00"
       }
     ]
   }

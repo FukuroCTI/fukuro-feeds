@@ -34,18 +34,6 @@
         "timestamp": "1790467200",
         "first_seen": "2026-09-24T00:00:00+00:00",
         "last_seen": "2026-09-27T00:00:00+00:00"
-      },
-      {
-        "uuid": "18720720-d6c1-5d99-b4c9-4a2b9ad81443",
-        "type": "url",
-        "category": "Network activity",
-        "value": "https://qxxdaft.it.com/moneypockett",
-        "comment": "Phishing lure impersonating Touch 'n Go, from a QR code",
-        "to_ids": true,
-        "disable_correlation": false,
-        "timestamp": "1790467200",
-        "first_seen": "2026-09-27T00:00:00+00:00",
-        "last_seen": "2026-09-27T00:00:00+00:00"
       }
     ]
   }

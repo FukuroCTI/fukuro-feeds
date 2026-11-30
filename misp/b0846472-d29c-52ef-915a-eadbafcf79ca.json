@@ -46,30 +46,6 @@
         "timestamp": "1790294400",
         "first_seen": "2026-09-25T00:00:00+00:00",
         "last_seen": "2026-09-25T00:00:00+00:00"
-      },
-      {
-        "uuid": "08ff0182-4aaa-57a4-aedb-d76234f9f0fb",
-        "type": "url",
-        "category": "Network activity",
-        "value": "https://m-oil.cyou/moneypocket48",
-        "comment": "Phishing lure impersonating Touch 'n Go, from a QR code",
-        "to_ids": true,
-        "disable_correlation": false,
-        "timestamp": "1790294400",
-        "first_seen": "2026-09-25T00:00:00+00:00",
-        "last_seen": "2026-09-25T00:00:00+00:00"
-      },
-      {
-        "uuid": "a5c75f10-7403-51d0-b336-02fcbb8f26e8",
-        "type": "url",
-        "category": "Network activity",
-        "value": "https://moneypocket48.my-tng.link/",
-        "comment": "Phishing lure impersonating Touch 'n Go, from a QR code",
-        "to_ids": true,
-        "disable_correlation": false,
-        "timestamp": "1790294400",
-        "first_seen": "2026-09-25T00:00:00+00:00",
-        "last_seen": "2026-09-25T00:00:00+00:00"
       }
     ]
   }

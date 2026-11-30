@@ -18,6 +18,25 @@
     "threat_level_id": 2,
     "timestamp": 1790640000
   },
+  "20173f5f-f4ee-51cd-bf4e-9d6116d9a287": {
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "info": "Phishing lure impersonating DHL",
+    "date": "2026-11-30",
+    "analysis": 2,
+    "threat_level_id": 2,
+    "timestamp": 1795996800
+  },
   "83b04d9b-c15b-597b-abe5-7e194fb3cac5": {
     "Orgc": {
       "name": "FukuroCTI",

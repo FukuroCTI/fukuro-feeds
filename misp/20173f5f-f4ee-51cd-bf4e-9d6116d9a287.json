@@ -1,0 +1,64 @@
+{
+  "Event": {
+    "uuid": "20173f5f-f4ee-51cd-bf4e-9d6116d9a287",
+    "info": "Phishing lure impersonating DHL",
+    "date": "2026-11-30",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "published": true,
+    "publish_timestamp": "1795996800",
+    "timestamp": "1795996800",
+    "protected": false,
+    "extends_uuid": "",
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "d8934ae7-5bc9-515d-9227-b165383ebe69",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "dhlexpressservice.com",
+        "comment": "Phishing lure impersonating DHL",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1795996800",
+        "first_seen": "2026-11-30T00:00:00+00:00",
+        "last_seen": "2026-11-30T00:00:00+00:00"
+      },
+      {
+        "uuid": "d26b2840-c1c4-5a9d-b643-f430cc0b086b",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://dhlexpressservice.com/",
+        "comment": "Phishing lure impersonating DHL",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1795996800",
+        "first_seen": "2026-11-30T00:00:00+00:00",
+        "last_seen": "2026-11-30T00:00:00+00:00"
+      },
+      {
+        "uuid": "7284a466-4337-52e9-a347-fdde98ee8f13",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://dhlexpressservice.com/track",
+        "comment": "Phishing lure impersonating DHL",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1795996800",
+        "first_seen": "2026-11-30T00:00:00+00:00",
+        "last_seen": "2026-11-30T00:00:00+00:00"
+      }
+    ]
+  }
+}
