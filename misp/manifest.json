@@ -169,5 +169,24 @@
     "analysis": 2,
     "threat_level_id": 2,
     "timestamp": 1791417600
+  },
+  "e7e9c6d6-5f62-53b8-82b7-4e88c6509a62": {
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "info": "Phishing lure impersonating Microsoft",
+    "date": "2026-12-01",
+    "analysis": 2,
+    "threat_level_id": 2,
+    "timestamp": 1796083200
   }
 }
