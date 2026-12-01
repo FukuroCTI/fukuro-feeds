@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c61eb498-fed6-56a9-b088-ad88635b74fc",
+  "id": "bundle--1bf28b3d-ecd8-5d14-a915-e4bc7bd6a557",
   "objects": [
     {
       "type": "identity",
@@ -50,6 +50,31 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing for Information: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1598.003",
+          "url": "https://attack.mitre.org/techniques/T1598/003/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a",
       "created": "2026-09-22T00:00:00.000Z",
       "modified": "2026-09-22T00:00:00.000Z",
@@ -70,6 +95,31 @@
           "kill_chain_name": "mitre-attack",
           "phase_name": "resource-development"
         }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d08d2cb9-1f2c-588d-adb7-5482267a0e25",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "domain: cimb-learning-prototype.vercel.app",
+      "description": "Phishing lure impersonating CIMB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'cimb-learning-prototype.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2027-03-01T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
       ]
     },
     {
@@ -273,6 +323,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://cimb-learning-prototype.vercel.app/",
+      "description": "Phishing lure impersonating CIMB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://cimb-learning-prototype.vercel.app/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2026-12-31T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7a666cb-12b5-550e-b00b-ecbdbcce3d87",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://cimb-learning-prototype.vercel.app/signup",
+      "description": "Phishing lure impersonating CIMB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://cimb-learning-prototype.vercel.app/signup']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2026-12-31T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--714af94b-7667-5a1f-9c1a-de7f4f559038",
       "created": "2026-11-30T00:00:00.000Z",
       "modified": "2026-11-30T00:00:00.000Z",
@@ -351,6 +450,34 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--84650aa3-7aae-5643-9b7f-4cca45694ecb",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--95902448-a7e6-5201-97dc-795f519cc12f",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a84d8dbb-0c91-52bd-9779-e43dcd4f7ac3",
       "created": "2026-11-30T00:00:00.000Z",
       "modified": "2026-11-30T00:00:00.000Z",
@@ -375,6 +502,50 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--89d45935-150b-5892-80ea-d214127c1abb",
       "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f2fda4ed-5d40-54b9-9f83-f930aea037b6",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7e18ac7f-ddee-5938-8d1e-30a062ea2a46",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing lure impersonating CIMB",
+      "published": "2026-12-01T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+        "indicator--d08d2cb9-1f2c-588d-adb7-5482267a0e25",
+        "indicator--c7a666cb-12b5-550e-b00b-ecbdbcce3d87",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ],
+      "external_references": [
+        {
+          "source_name": "FukuroCTI",
+          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/reports/2026/12/2026-12-01_phish-cimb-vercel-app"
+        }
+      ]
     },
     {
       "type": "report",
@@ -450,6 +621,7 @@
       "object_refs": [
         "indicator--94298cfd-5f90-5107-a44c-c7a6c5d4d265",
         "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
         "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
       ],
       "external_references": [
@@ -476,7 +648,8 @@
       ],
       "object_refs": [
         "indicator--232ad215-84fc-57d8-a3a1-806540bc0c5b",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
       ],
       "external_references": [
         {
@@ -504,6 +677,7 @@
         "indicator--d299a068-24a9-53b9-b79d-b844079bc53a",
         "indicator--98d948e1-4c38-5504-9445-f4c468ca66de",
         "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
         "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
       ],
       "external_references": [
@@ -530,7 +704,8 @@
       ],
       "object_refs": [
         "indicator--232ad215-84fc-57d8-a3a1-806540bc0c5b",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
       ],
       "external_references": [
         {
@@ -556,7 +731,8 @@
       ],
       "object_refs": [
         "indicator--735f6e8f-0426-58e8-adbc-e45f90e82cae",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
       ],
       "external_references": [
         {
@@ -583,6 +759,7 @@
       "object_refs": [
         "indicator--27c808b6-efbd-5847-bd13-1f6b77ba145e",
         "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
         "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
       ],
       "external_references": [

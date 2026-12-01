@@ -1,0 +1,64 @@
+{
+  "Event": {
+    "uuid": "90d55379-be1d-5682-817f-d12016d6a876",
+    "info": "Phishing lure impersonating CIMB",
+    "date": "2026-12-01",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "published": true,
+    "publish_timestamp": "1796083200",
+    "timestamp": "1796083200",
+    "protected": false,
+    "extends_uuid": "",
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "0a2f753e-ad52-5bc2-9104-c6d982d1b754",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "cimb-learning-prototype.vercel.app",
+        "comment": "Phishing lure impersonating CIMB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796083200",
+        "first_seen": "2026-12-01T00:00:00+00:00",
+        "last_seen": "2026-12-01T00:00:00+00:00"
+      },
+      {
+        "uuid": "2f394171-3c51-53c0-8ec3-c3e596164efe",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://cimb-learning-prototype.vercel.app/",
+        "comment": "Phishing lure impersonating CIMB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796083200",
+        "first_seen": "2026-12-01T00:00:00+00:00",
+        "last_seen": "2026-12-01T00:00:00+00:00"
+      },
+      {
+        "uuid": "da572222-01cd-58c5-982c-3e74d4e70dc1",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://cimb-learning-prototype.vercel.app/signup",
+        "comment": "Phishing lure impersonating CIMB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796083200",
+        "first_seen": "2026-12-01T00:00:00+00:00",
+        "last_seen": "2026-12-01T00:00:00+00:00"
+      }
+    ]
+  }
+}
