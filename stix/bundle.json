@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f080f2bb-8635-5613-9001-5f8e8704f322",
+  "id": "bundle--3edd9136-eaf9-5bb6-bdc5-12858f487ca4",
   "objects": [
     {
       "type": "identity",
@@ -274,6 +274,31 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8c7a975d-15a7-5445-953b-2b65b65c63c6",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "domain: tng-pocket-claim.vxm-my.com",
+      "description": "Phishing lure impersonating Touch 'n Go",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'tng-pocket-claim.vxm-my.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-03-03T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--27c808b6-efbd-5847-bd13-1f6b77ba145e",
       "created": "2026-09-22T00:00:00.000Z",
       "modified": "2026-09-22T00:00:00.000Z",
@@ -469,6 +494,55 @@
       ]
     },
     {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://tng-pocket-claim.vxm-my.com/",
+      "description": "Phishing lure impersonating Touch 'n Go",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://tng-pocket-claim.vxm-my.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-01-02T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b92ee54-403f-5808-91bf-940055af7fab",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://tng-pocket-claim.vxm-my.com/login.php",
+      "description": "Phishing lure impersonating Touch 'n Go",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://tng-pocket-claim.vxm-my.com/login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-01-02T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
       "type": "relationship",
       "spec_version": "2.1",
       "id": "relationship--036329a7-8706-5ac8-8210-6267541c5e34",
@@ -513,6 +587,34 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--340b5567-be1b-5182-b488-8e1ace7d838a",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b23124e-6da9-56a0-a025-889c10124e66",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--41563dcf-df4c-52c9-9829-648e8cc11d61",
       "created": "2026-10-08T00:00:00.000Z",
       "modified": "2026-10-08T00:00:00.000Z",
@@ -537,6 +639,20 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
       "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--67e23d50-dcd5-5f0d-8245-12c888c5140c",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
     },
     {
       "type": "relationship",
@@ -607,6 +723,36 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
       "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9f229cc8-2e3b-50f8-a43e-88d8f4534609",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing lure impersonating Touch 'n Go",
+      "published": "2026-12-03T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+        "indicator--8c7a975d-15a7-5445-953b-2b65b65c63c6",
+        "indicator--8b92ee54-403f-5808-91bf-940055af7fab",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ],
+      "external_references": [
+        {
+          "source_name": "FukuroCTI",
+          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/reports/2026/12/2026-12-03_phish-touch-n-go-vxm-my-com"
+        }
+      ]
     },
     {
       "type": "report",

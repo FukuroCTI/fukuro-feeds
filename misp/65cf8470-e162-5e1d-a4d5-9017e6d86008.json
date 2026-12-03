@@ -1,0 +1,64 @@
+{
+  "Event": {
+    "uuid": "65cf8470-e162-5e1d-a4d5-9017e6d86008",
+    "info": "Phishing lure impersonating Touch 'n Go",
+    "date": "2026-12-03",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "published": true,
+    "publish_timestamp": "1796256000",
+    "timestamp": "1796256000",
+    "protected": false,
+    "extends_uuid": "",
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "ea64335f-5f80-55a3-830e-b3253419a41c",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "tng-pocket-claim.vxm-my.com",
+        "comment": "Phishing lure impersonating Touch 'n Go",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796256000",
+        "first_seen": "2026-12-03T00:00:00+00:00",
+        "last_seen": "2026-12-03T00:00:00+00:00"
+      },
+      {
+        "uuid": "9df2bd51-7a9e-5931-9765-d1354fba432f",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://tng-pocket-claim.vxm-my.com/",
+        "comment": "Phishing lure impersonating Touch 'n Go",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796256000",
+        "first_seen": "2026-12-03T00:00:00+00:00",
+        "last_seen": "2026-12-03T00:00:00+00:00"
+      },
+      {
+        "uuid": "d975d3ba-141c-5b7a-9f6c-a16bea177dff",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://tng-pocket-claim.vxm-my.com/login.php",
+        "comment": "Phishing lure impersonating Touch 'n Go",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796256000",
+        "first_seen": "2026-12-03T00:00:00+00:00",
+        "last_seen": "2026-12-03T00:00:00+00:00"
+      }
+    ]
+  }
+}
