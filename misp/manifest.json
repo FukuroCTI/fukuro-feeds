@@ -170,6 +170,25 @@
     "threat_level_id": 2,
     "timestamp": 1790294400
   },
+  "b2f89425-55b4-50b6-a2ed-fad9a62a5179": {
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "info": "Phishing lure impersonating RHB",
+    "date": "2026-12-07",
+    "analysis": 2,
+    "threat_level_id": 2,
+    "timestamp": 1796601600
+  },
   "c1cd58db-a490-5947-b445-80e82c2cab2f": {
     "Orgc": {
       "name": "FukuroCTI",

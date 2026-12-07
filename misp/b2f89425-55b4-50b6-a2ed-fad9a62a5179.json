@@ -1,0 +1,64 @@
+{
+  "Event": {
+    "uuid": "b2f89425-55b4-50b6-a2ed-fad9a62a5179",
+    "info": "Phishing lure impersonating RHB",
+    "date": "2026-12-07",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "published": true,
+    "publish_timestamp": "1796601600",
+    "timestamp": "1796601600",
+    "protected": false,
+    "extends_uuid": "",
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "94262c0e-8903-5214-ba1f-de850c7b977f",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "rhbbank.pics",
+        "comment": "Phishing lure impersonating RHB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796601600",
+        "first_seen": "2026-12-07T00:00:00+00:00",
+        "last_seen": "2026-12-07T00:00:00+00:00"
+      },
+      {
+        "uuid": "7d8fdf17-13fc-5f5d-bce0-07b435d9e4b9",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://rhbbank.pics/",
+        "comment": "Phishing lure impersonating RHB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796601600",
+        "first_seen": "2026-12-07T00:00:00+00:00",
+        "last_seen": "2026-12-07T00:00:00+00:00"
+      },
+      {
+        "uuid": "288d2021-1c0d-58ca-a24b-377d2eff4fc5",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://rhbbank.pics/index.html",
+        "comment": "Phishing lure impersonating RHB",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1796601600",
+        "first_seen": "2026-12-07T00:00:00+00:00",
+        "last_seen": "2026-12-07T00:00:00+00:00"
+      }
+    ]
+  }
+}

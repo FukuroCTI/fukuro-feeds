@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3edd9136-eaf9-5bb6-bdc5-12858f487ca4",
+  "id": "bundle--cacf8e51-5489-555b-af62-f9ad292e32d1",
   "objects": [
     {
       "type": "identity",
@@ -274,6 +274,31 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d1104192-33e5-5383-95a3-bf83d0d2828d",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "domain: rhbbank.pics",
+      "description": "Phishing lure impersonating RHB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'rhbbank.pics']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T00:00:00.000Z",
+      "valid_until": "2027-03-07T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8c7a975d-15a7-5445-953b-2b65b65c63c6",
       "created": "2026-12-03T00:00:00.000Z",
       "modified": "2026-12-03T00:00:00.000Z",
@@ -496,6 +521,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://rhbbank.pics/",
+      "description": "Phishing lure impersonating RHB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://rhbbank.pics/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T00:00:00.000Z",
+      "valid_until": "2027-01-06T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89674324-6ac2-5627-8651-7621e7078caf",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://rhbbank.pics/index.html",
+      "description": "Phishing lure impersonating RHB",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://rhbbank.pics/index.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T00:00:00.000Z",
+      "valid_until": "2027-01-06T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
       "created": "2026-12-03T00:00:00.000Z",
       "modified": "2026-12-03T00:00:00.000Z",
@@ -657,6 +731,20 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6dab45ac-0453-5a0d-8e0d-ed686195feb4",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--84650aa3-7aae-5643-9b7f-4cca45694ecb",
       "created": "2026-12-01T00:00:00.000Z",
       "modified": "2026-12-01T00:00:00.000Z",
@@ -666,6 +754,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--91af9c4c-4c1c-504a-967e-3a3abd986296",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
       "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
     },
     {
@@ -723,6 +825,35 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
       "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2145088e-7ed8-552a-a81f-a33390173dca",
+      "created": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-07T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing lure impersonating RHB",
+      "published": "2026-12-07T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
+        "indicator--d1104192-33e5-5383-95a3-bf83d0d2828d",
+        "indicator--89674324-6ac2-5627-8651-7621e7078caf",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ],
+      "external_references": [
+        {
+          "source_name": "FukuroCTI",
+          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/reports/2026/12/2026-12-07_phish-rhb-rhbbank-pics"
+        }
+      ]
     },
     {
       "type": "report",
