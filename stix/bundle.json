@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--cacf8e51-5489-555b-af62-f9ad292e32d1",
+  "id": "bundle--0443f60b-4602-5fae-a61c-28bf84cd2030",
   "objects": [
     {
       "type": "identity",
@@ -165,6 +165,31 @@
       "pattern_type": "stix",
       "valid_from": "2026-09-25T00:00:00.000Z",
       "valid_until": "2026-12-24T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8feb37c9-6217-543d-9ccb-7fd4bc5c537f",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "domain: microsoft.enterprisesupportcenter.com",
+      "description": "Phishing lure impersonating Microsoft",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'microsoft.enterprisesupportcenter.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-18T00:00:00.000Z",
+      "valid_until": "2027-03-18T00:00:00.000Z",
       "confidence": 85,
       "labels": [
         "tlp:clear",
@@ -521,6 +546,30 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3ae849ae-a79a-502a-9fbf-8b3a7c9d85fd",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "url: https://microsoft.enterprisesupportcenter.com/",
+      "description": "Phishing lure impersonating Microsoft",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://microsoft.enterprisesupportcenter.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-18T00:00:00.000Z",
+      "valid_until": "2027-01-17T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
       "created": "2026-12-07T00:00:00.000Z",
       "modified": "2026-12-07T00:00:00.000Z",
@@ -731,6 +780,20 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6b6d1548-55b2-5b7b-aee8-14f6d1abdc60",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3ae849ae-a79a-502a-9fbf-8b3a7c9d85fd",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6dab45ac-0453-5a0d-8e0d-ed686195feb4",
       "created": "2026-12-07T00:00:00.000Z",
       "modified": "2026-12-07T00:00:00.000Z",
@@ -801,6 +864,34 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--afdffa28-372e-5b46-bb4b-f360b68ee271",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3ae849ae-a79a-502a-9fbf-8b3a7c9d85fd",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da019bd9-10ea-5840-9f8a-be0e2981ed86",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3ae849ae-a79a-502a-9fbf-8b3a7c9d85fd",
+      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e1a91682-3619-5aac-8029-e88428040e3d",
       "created": "2026-10-08T00:00:00.000Z",
       "modified": "2026-10-08T00:00:00.000Z",
@@ -825,6 +916,35 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--a5f22799-98a7-5769-90bd-3018e47d6290",
       "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9383bfa0-a714-5b8c-9145-a791429ae2a9",
+      "created": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing lure impersonating Microsoft",
+      "published": "2026-12-18T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--3ae849ae-a79a-502a-9fbf-8b3a7c9d85fd",
+        "indicator--8feb37c9-6217-543d-9ccb-7fd4bc5c537f",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ],
+      "external_references": [
+        {
+          "source_name": "FukuroCTI",
+          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/microsoft/2026/12/2026-12-18_phish-microsoft-enterprisesupportcenter-com"
+        }
+      ]
     },
     {
       "type": "report",
@@ -888,6 +1008,35 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d80cdc0c-914a-5162-8d56-cfe55a997bab",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "name": "Phishing lure impersonating Microsoft",
+      "published": "2026-12-01T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+        "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ],
+      "external_references": [
+        {
+          "source_name": "FukuroCTI",
+          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/microsoft/2026/12/2026-12-01_phish-microsoft-o356-ee"
+        }
+      ]
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7e18ac7f-ddee-5938-8d1e-30a062ea2a46",
       "created": "2026-12-01T00:00:00.000Z",
       "modified": "2026-12-01T00:00:00.000Z",
@@ -912,35 +1061,6 @@
         {
           "source_name": "FukuroCTI",
           "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/reports/2026/12/2026-12-01_phish-cimb-vercel-app"
-        }
-      ]
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--1ad6b140-55be-53af-b4ad-a778a80f4505",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "name": "Phishing lure impersonating Microsoft",
-      "published": "2026-12-01T00:00:00.000Z",
-      "report_types": [
-        "threat-report"
-      ],
-      "object_refs": [
-        "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
-        "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
-        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
-        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
-      ],
-      "external_references": [
-        {
-          "source_name": "FukuroCTI",
-          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/reports/2026/12/2026-12-01_phish-microsoft-o356-ee"
         }
       ]
     },

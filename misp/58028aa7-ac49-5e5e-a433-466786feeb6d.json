@@ -1,0 +1,52 @@
+{
+  "Event": {
+    "uuid": "58028aa7-ac49-5e5e-a433-466786feeb6d",
+    "info": "Phishing lure impersonating Microsoft",
+    "date": "2026-12-18",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "published": true,
+    "publish_timestamp": "1797552000",
+    "timestamp": "1797552000",
+    "protected": false,
+    "extends_uuid": "",
+    "Orgc": {
+      "name": "FukuroCTI",
+      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "e740498f-801e-5bf9-ac22-ac0a17cd30df",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "microsoft.enterprisesupportcenter.com",
+        "comment": "Phishing lure impersonating Microsoft",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1797552000",
+        "first_seen": "2026-12-18T00:00:00+00:00",
+        "last_seen": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "uuid": "804fd2f2-01b1-5722-9d2a-45e9f9f0f77b",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://microsoft.enterprisesupportcenter.com/",
+        "comment": "Phishing lure impersonating Microsoft",
+        "to_ids": true,
+        "disable_correlation": false,
+        "timestamp": "1797552000",
+        "first_seen": "2026-12-18T00:00:00+00:00",
+        "last_seen": "2026-12-18T00:00:00+00:00"
+      }
+    ]
+  }
+}
