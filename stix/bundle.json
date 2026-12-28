@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--69621996-c728-5f16-bdca-022f45c44d77",
+  "id": "bundle--c01a8a90-e6ae-5188-8d78-8a7959f10e2b",
   "objects": [
     {
       "type": "identity",
@@ -108,7 +108,7 @@
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "name": "domain: dhlexpressservice.com",
-      "description": "Phishing lure impersonating DHL",
+      "description": "Fake company site using the name of DHL",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -140,31 +140,6 @@
       "pattern_type": "stix",
       "valid_from": "2026-12-18T00:00:00.000Z",
       "valid_until": "2027-03-18T00:00:00.000Z",
-      "confidence": 85,
-      "labels": [
-        "tlp:clear",
-        "lure-domain"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "name": "domain: microsoft.o356.ee",
-      "description": "Phishing lure impersonating Microsoft",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'microsoft.o356.ee']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-01T00:00:00.000Z",
-      "valid_until": "2027-03-01T00:00:00.000Z",
       "confidence": 85,
       "labels": [
         "tlp:clear",
@@ -248,30 +223,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "name": "url: http://microsoft.o356.ee/0ekxrgqe64d9e4vz",
-      "description": "Phishing lure impersonating Microsoft",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'http://microsoft.o356.ee/0ekxrgqe64d9e4vz']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-01T00:00:00.000Z",
-      "valid_until": "2026-12-31T00:00:00.000Z",
-      "confidence": 85,
-      "labels": [
-        "tlp:clear"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--714af94b-7667-5a1f-9c1a-de7f4f559038",
       "created": "2026-11-30T00:00:00.000Z",
       "modified": "2026-11-30T00:00:00.000Z",
@@ -280,7 +231,7 @@
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "name": "url: https://dhlexpressservice.com/",
-      "description": "Phishing lure impersonating DHL",
+      "description": "Fake company site using the name of DHL",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -305,7 +256,7 @@
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "name": "url: https://dhlexpressservice.com/track",
-      "description": "Phishing lure impersonating DHL",
+      "description": "Fake company site using the name of DHL",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -444,20 +395,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--036329a7-8706-5ac8-8210-6267541c5e34",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "relationship_type": "indicates",
-      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
-      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--092c8800-dd0e-58ef-ba81-aa07f57c43bc",
       "created": "2026-11-30T00:00:00.000Z",
       "modified": "2026-11-30T00:00:00.000Z",
@@ -467,20 +404,6 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
-      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--33748f17-9803-5f5f-9c04-3ff52f6f69c9",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "relationship_type": "indicates",
-      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
       "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
     },
     {
@@ -528,20 +451,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5f0a8bf6-f11d-54c0-9770-19481b68eb7d",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "relationship_type": "indicates",
-      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
-      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--67e23d50-dcd5-5f0d-8245-12c888c5140c",
       "created": "2026-12-03T00:00:00.000Z",
       "modified": "2026-12-03T00:00:00.000Z",
@@ -580,20 +489,6 @@
       "relationship_type": "indicates",
       "source_ref": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
       "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a84d8dbb-0c91-52bd-9779-e43dcd4f7ac3",
-      "created": "2026-11-30T00:00:00.000Z",
-      "modified": "2026-11-30T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "relationship_type": "indicates",
-      "source_ref": "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
-      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
     },
     {
       "type": "relationship",
@@ -727,35 +622,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d80cdc0c-914a-5162-8d56-cfe55a997bab",
-      "created": "2026-12-01T00:00:00.000Z",
-      "modified": "2026-12-01T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "name": "Phishing lure impersonating Microsoft",
-      "published": "2026-12-01T00:00:00.000Z",
-      "report_types": [
-        "threat-report"
-      ],
-      "object_refs": [
-        "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
-        "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
-        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
-        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
-      ],
-      "external_references": [
-        {
-          "source_name": "FukuroCTI",
-          "url": "https://github.com/FukuroCTI/fukuro-reports/tree/main/microsoft/2026/12/2026-12-01_phish-microsoft-o356-ee"
-        }
-      ]
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--31443c87-ea60-5add-9a99-52b80f34006d",
       "created": "2026-11-30T00:00:00.000Z",
       "modified": "2026-11-30T00:00:00.000Z",
@@ -763,7 +629,7 @@
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
-      "name": "Phishing lure impersonating DHL",
+      "name": "Fake company site using the name of DHL",
       "published": "2026-11-30T00:00:00.000Z",
       "report_types": [
         "threat-report"
@@ -772,7 +638,6 @@
         "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
         "indicator--714af94b-7667-5a1f-9c1a-de7f4f559038",
         "indicator--5fd99e84-c259-5ae0-87c1-a63aeeb3bcc9",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
         "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
       ],
       "external_references": [
