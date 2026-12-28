@@ -1,23 +1,4 @@
 {
-  "0254b778-29e1-5d5b-82da-51e474383812": {
-    "Orgc": {
-      "name": "FukuroCTI",
-      "uuid": "bf364d75-c3d3-578b-a3d1-d851af3f9a90"
-    },
-    "Tag": [
-      {
-        "colour": "#ffffff",
-        "local": false,
-        "name": "tlp:clear",
-        "relationship_type": ""
-      }
-    ],
-    "info": "Phishing lure impersonating Touch 'n Go, from a QR code",
-    "date": "2026-09-29",
-    "analysis": 2,
-    "threat_level_id": 2,
-    "timestamp": 1790640000
-  },
   "20173f5f-f4ee-51cd-bf4e-9d6116d9a287": {
     "Orgc": {
       "name": "FukuroCTI",
@@ -107,7 +88,7 @@
         "relationship_type": ""
       }
     ],
-    "info": "Phishing lure impersonating RHB",
+    "info": "Fake company site using the name of RHB",
     "date": "2026-12-07",
     "analysis": 2,
     "threat_level_id": 2,
